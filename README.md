@@ -1,7 +1,7 @@
 # VibeFit — AI Fashion & Personal Styling Platform
 
 A responsive full-stack portfolio project for men, women and unisex styling. Users choose a destination, preferred style and main clothing colour to receive outfit, footwear, accessory, hairstyle/grooming and makeup inspiration. A colour matching engine recommends complementary colours.
-
+image link - https://github.com/nishadi-ranasinghe/VibeFit/blob/main/1.PNG
 ## Included
 - Responsive editorial-style landing page
 - Men / Women / Unisex styling choices
