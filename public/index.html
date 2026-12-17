@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VibeFit — Your Personal Style Assistant</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="nav"><a class="brand" href="#"><span class="brand-mark">v.</span><span>vibefit<small>YOUR PERSONAL STYLE ASSISTANT</small></span></a><nav><a href="#stylist">Style finder</a><a href="#tryon">Virtual try-on</a><a href="#about">About</a><button class="nav-cta" onclick="document.querySelector('#stylist').scrollIntoView({behavior:'smooth'})">Find my look ↗</button></nav><button class="menu" id="menu">☰</button></header>
+<main>
+<section class="hero"><div class="hero-copy"><span class="eyebrow">STYLE THAT GOES WHERE YOU GO</span><h1>Your destination.<br><i>Your style.</i></h1><p>Discover outfit ideas, colour combinations, hairstyles and grooming inspiration made for your plans — whatever your style or identity.</p><a class="button dark" href="#stylist">Create my look <span>↗</span></a><div class="hero-meta"><span>01 / DESTINATION</span><span>02 / COLOUR</span><span>03 / YOUR LOOK</span></div></div><div class="hero-art"><div class="art-label">THE STYLE EDIT / 2026</div><div class="fashion-photo"><div class="photo-overlay"><span>CURATED FOR YOU</span><b>Make every<br>moment a look.</b></div></div><div class="swatch-card"><span>COLOUR STORY</span><div><i style="background:#263c34"></i><i style="background:#d4b99a"></i><i style="background:#b86e55"></i><i style="background:#e9dfd0"></i></div></div></div></section>
+<section class="intro"><span class="eyebrow">A BETTER WAY TO GET READY</span><h2>Not just what to wear.<br><i>How to bring it all together.</i></h2><p>Choose where you're going, tell us the colour you love, and explore a coordinated look from head to toe.</p></section>
+<section class="stylist section" id="stylist"><div class="section-head"><div><span class="eyebrow">01 / PERSONAL STYLE FINDER</span><h2>Let's build your look.</h2></div><span class="step-count">YOUR STYLE, YOUR RULES</span></div>
+<div class="finder-grid"><div class="form-panel">
+<label>Who are we styling?</label><div class="choice-row" id="genderChoices"><button class="choice active" data-value="Women">Women</button><button class="choice" data-value="Men">Men</button><button class="choice" data-value="Unisex">Unisex</button></div>
+<label for="destination">Where are you going?</label><select id="destination"><option>Beach</option><option>Mountain</option><option>University</option><option>Office</option><option>Wedding</option><option>Restaurant</option><option>Night party</option><option>Shopping mall</option><option>Casual outing</option></select>
+<label for="style">Your preferred vibe</label><select id="style"><option>Casual chic</option><option>Elegant</option><option>Smart casual</option><option>Streetwear</option><option>Traditional</option><option>Minimal</option><option>Sporty</option></select>
+<label for="baseColor">Choose your main dress colour</label><div class="color-picker" id="colorPicker"></div><div class="selected-color">Selected: <b id="colorName">Black</b></div>
+<label for="weather">Weather / climate</label><select id="weather"><option>Mild</option><option>Hot / Sunny</option><option>Rainy</option><option>Cold</option></select>
+<button class="button dark full" id="generate">Generate my style <span>✦</span></button>
+</div><div class="result-panel" id="recommendation"><div class="empty-state"><div class="sparkle">✳</div><span>YOUR PERSONAL STYLE BOARD</span><h3>Your next great look<br>starts here.</h3><p>Choose your destination and favourite colour. We'll bring the pieces together.</p></div></div></div>
+</section>
+<section class="tryon section" id="tryon"><div class="tryon-copy"><span class="eyebrow">02 / VIRTUAL FITTING ROOM</span><h2>See the look<br><i>before the moment.</i></h2><p>Upload a clear photo and describe the outfit you want to preview. Connect a supported AI virtual try-on provider to generate realistic try-on results.</p><div class="tryon-note">Your photo should show one person clearly, with the body and clothing area visible. Only upload photos you have permission to use.</div></div>
+<div class="tryon-panel"><form id="tryonForm"><label class="upload-zone" for="personImage"><span class="upload-icon">＋</span><b>Upload your photo</b><small>JPG, PNG or WEBP · Max 8 MB</small><img id="preview" class="preview hidden" alt="Your uploaded photo"><input id="personImage" name="personImage" type="file" accept="image/jpeg,image/png,image/webp" required></label><label for="garment">Describe your outfit</label><textarea id="garment" rows="3" placeholder="Example: A cream linen shirt, tailored olive trousers and white sneakers..." required></textarea><button class="button dark full">Prepare virtual try-on <span>↗</span></button></form><div id="tryonStatus" class="tryon-status">AI generation requires a configured provider connection on the server.</div></div></section>
+<section class="about section" id="about"><span class="eyebrow">THE VIBEFIT PHILOSOPHY</span><h2>Style is personal.<br><i>It should feel like you.</i></h2><div class="about-grid"><p>VibeFit is a styling companion for everyone. It combines destination-aware outfit inspiration, colour coordination and personal grooming ideas in one simple experience.</p><p>Recommendations are starting points, not rules. Mix, adapt and make every look your own.</p></div></section>
+</main><footer><a class="brand" href="#"><span class="brand-mark">v.</span><span>vibefit<small>YOUR PERSONAL STYLE ASSISTANT</small></span></a><span>© 2026 VibeFit · Style without boundaries</span></footer>
+<script src="app.js"></script>
+</body></html>
